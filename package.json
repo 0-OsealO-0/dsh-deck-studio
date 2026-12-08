@@ -17,6 +17,8 @@
     "vendor",
     "cordis.patch.yml",
     "icon.svg",
+    "icon-180.png",
+    "screenshots.json",
     "locale",
     "skills",
     "templates",
@@ -37,6 +39,11 @@
     "slides"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0-OsealO-0/dsh-deck-studio.git"
+  },
+  "homepage": "https://github.com/0-OsealO-0/dsh-deck-studio#readme",
   "peerDependencies": {
     "@deepseek-ai/schemastery": "^3.18.1",
     "@deepseek-ai/dsh-skill": "^0.1.5-rc.3 || ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.3",
